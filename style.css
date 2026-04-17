@@ -1,0 +1,68 @@
+*{
+    /*bloco de reset*/
+    box-sizing: border-box;
+}
+body{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #8fc0e0; /*cor em hexadecimal*/
+    padding: 20px;/*alterei o padding 16/04*/
+}
+header{
+    background-color: #00a2ff;/*cinza cocô kkkk */
+    color: #000000; /*branco em hexadecimal*/
+    text-align: center; /*centraliza o texto*/
+}
+nav a{ /*nav navigation a a, de link, vou trabalhar só no link*/
+    color: black;
+    text-decoration: none; /*tirei toda a decoração do texto*/
+    padding: 4px;
+    border-top-left-radius: 10px;
+    border-top-left-radius: 10px;/*radius é a borda arredondada*/
+    background-color: #5d94e6cc;
+    border-bottom-color: #d8d;
+}
+nav a:hover{color: green;}
+.bloco{ /*declaração de class, a class procede de "." */
+    background-color: #a2e5ffcc;
+    color: rgb(0, 57, 110);
+    border: 1px dotted rgba(255, 0, 0, 0.2); /*borda geral tracejada*/
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-top: 2px solid rgb(10, 10, 97); /*borda superior solida*/
+}
+#galeria{ /* # significa id, onde coloca-se por ex.: id="galeria"
+    só pode ter 1 com mesmo nome por página*/
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px; /*espaço entre elementos dentro do id*/
+    justify-content: center;/*centraliza horizontal*/ /*reforçando que ele vai estar "flexivel"*/
+    padding: 20px;
+
+}
+.foto{
+    background: #0d9eff;
+    padding: 12px 12px 20px 12px; /*lat dir, esq, baixo e topo*/
+    border: 1px solid #84d8ff;
+    box-shadow: 0 4px 10px #000000;
+    width: 220px;/*largura*/
+    text-align: center;/*alinhamento ao centro*/
+    border-radius: 4px;
+}
+
+.foto img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /*efeito de sobrepor*/
+    display: block;
+}
+.foto:hover{
+    transform: scale(1.50) rotate(-5deg); 
+}
+.legenda{
+    margin-top: 10px;
+    font-family: 'Courier New', Courier, monospace ;
+    font-size: 17px;
+    font-style: italic;
+}
